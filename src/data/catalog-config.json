@@ -1,0 +1,1399 @@
+{
+  "version": "1.0.0",
+  "defaultBikeId": "crf150l",
+  "motorcycles": [
+    {
+      "id": "crf150l",
+      "name": "Honda CRF 150L",
+      "brand": "Honda",
+      "category": "trail",
+      "categoryLabel": "Trail",
+      "yearTag": "2018–2026",
+      "baseGlbFile": "crf150l_base.glb",
+      "defaultCamera": {
+        "position": [3.25, 1.48, 2.9],
+        "target": [0, 0.64, 0]
+      },
+      "slots": [
+        {
+          "id": "front_fender",
+          "label": "Spakbor Depan",
+          "shortLabel": "Spakbor",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [2.25, 1.32, 1.85],
+            "target": [0.55, 0.78, 0]
+          },
+          "options": [
+            {
+              "id": "crf_ff_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Part standar pabrikan",
+              "isStock": true,
+              "glbFile": "crf150l_front_fender_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "crf_ff_v1",
+              "name": "Spakbor Racing MX Pro",
+              "subtitle": "Profil tinggi aerodinamis",
+              "glbFile": "crf150l_front_fender_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Racing",
+                  "hex": "#C81E1E",
+                  "finish": "glossy",
+                  "sku": "CRF-FEND-RED",
+                  "defaultPrice": 120000
+                },
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1F2328",
+                  "finish": "matte",
+                  "sku": "CRF-FEND-BLK",
+                  "defaultPrice": 125000
+                },
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Mutiara",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "CRF-FEND-WHT",
+                  "defaultPrice": 120000
+                },
+                {
+                  "id": "yellow_fluo",
+                  "name": "Kuning Fluo",
+                  "hex": "#EAB308",
+                  "finish": "glossy",
+                  "sku": "CRF-FEND-YLW",
+                  "defaultPrice": 130000
+                }
+              ]
+            },
+            {
+              "id": "crf_ff_v2",
+              "name": "Spakbor Supermoto Pendek",
+              "subtitle": "Kompak untuk ban jalan raya",
+              "glbFile": "crf150l_front_fender_v2.glb",
+              "placeholderStyle": "v2",
+              "colors": [
+                {
+                  "id": "black_gloss",
+                  "name": "Hitam Glossy",
+                  "hex": "#17191C",
+                  "finish": "glossy",
+                  "sku": "CRF-FEND-SM-BLK",
+                  "defaultPrice": 135000
+                },
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Factory",
+                  "hex": "#DC2626",
+                  "finish": "glossy",
+                  "sku": "CRF-FEND-SM-RED",
+                  "defaultPrice": 135000
+                },
+                {
+                  "id": "grey_matte",
+                  "name": "Abu Nardo Doff",
+                  "hex": "#6B7280",
+                  "finish": "matte",
+                  "sku": "CRF-FEND-SM-GRY",
+                  "defaultPrice": 140000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "headlamp",
+          "label": "Headlamp / Batok Depan",
+          "shortLabel": "Headlamp",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [1.7, 1.38, 1.15],
+            "target": [0.56, 1.04, 0]
+          },
+          "options": [
+            {
+              "id": "crf_hl_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Batok lampu standar pabrikan",
+              "isStock": true,
+              "glbFile": "crf150l_headlamp_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "crf_hl_v1",
+              "name": "Batok LED Enduro V1",
+              "subtitle": "Desain agresif + visor tajam",
+              "glbFile": "crf150l_headlamp_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Rally",
+                  "hex": "#F4F6F8",
+                  "finish": "glossy",
+                  "sku": "CRF-HEAD-WHT",
+                  "defaultPrice": 185000
+                },
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Racing",
+                  "hex": "#C81E1E",
+                  "finish": "glossy",
+                  "sku": "CRF-HEAD-RED",
+                  "defaultPrice": 185000
+                },
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1F2328",
+                  "finish": "matte",
+                  "sku": "CRF-HEAD-BLK",
+                  "defaultPrice": 195000
+                }
+              ]
+            },
+            {
+              "id": "crf_hl_v2",
+              "name": "Number Plate Cross V2",
+              "subtitle": "Model kompetisi tanpa reflektor",
+              "glbFile": "crf150l_headlamp_v2.glb",
+              "placeholderStyle": "v2",
+              "colors": [
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Kompetisi",
+                  "hex": "#FFFFFF",
+                  "finish": "glossy",
+                  "sku": "CRF-HEAD-NP-WHT",
+                  "defaultPrice": 115000
+                },
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1B1E22",
+                  "finish": "matte",
+                  "sku": "CRF-HEAD-NP-BLK",
+                  "defaultPrice": 120000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shroud",
+          "label": "Shroud",
+          "shortLabel": "Shroud",
+          "isPair": true,
+          "pairNote": "Wajib sepasang Kiri & Kanan (1 SKU = 1 Set)",
+          "cameraPreset": {
+            "position": [2.1, 1.28, 2.2],
+            "target": [0.12, 0.76, 0]
+          },
+          "options": [
+            {
+              "id": "crf_sh_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Shroud standar pabrikan",
+              "isStock": true,
+              "glbFile": "crf150l_shroud_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "crf_sh_v1",
+              "name": "Shroud Aero Wing V1 (Set)",
+              "subtitle": "Sepasang Kiri & Kanan • Ventilasi lebar",
+              "glbFile": "crf150l_shroud_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1E2227",
+                  "finish": "matte",
+                  "sku": "CRF-SHRD-BLK-SET",
+                  "defaultPrice": 250000
+                },
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Racing",
+                  "hex": "#C81E1E",
+                  "finish": "glossy",
+                  "sku": "CRF-SHRD-RED-SET",
+                  "defaultPrice": 245000
+                },
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Factory",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "CRF-SHRD-WHT-SET",
+                  "defaultPrice": 245000
+                },
+                {
+                  "id": "blue_gloss",
+                  "name": "Biru Team",
+                  "hex": "#1D4ED8",
+                  "finish": "glossy",
+                  "sku": "CRF-SHRD-BLU-SET",
+                  "defaultPrice": 255000
+                }
+              ]
+            },
+            {
+              "id": "crf_sh_v2",
+              "name": "Shroud CRF450 Look V2 (Set)",
+              "subtitle": "Sepasang Kiri & Kanan • Garis agresif",
+              "glbFile": "crf150l_shroud_v2.glb",
+              "placeholderStyle": "v2",
+              "colors": [
+                {
+                  "id": "red_gloss",
+                  "name": "Merah HRC",
+                  "hex": "#B91C1C",
+                  "finish": "glossy",
+                  "sku": "CRF-SHRD-V2-RED-SET",
+                  "defaultPrice": 275000
+                },
+                {
+                  "id": "black_gloss",
+                  "name": "Hitam Glossy",
+                  "hex": "#15181B",
+                  "finish": "glossy",
+                  "sku": "CRF-SHRD-V2-BLK-SET",
+                  "defaultPrice": 275000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "side_panel",
+          "label": "Side Panel",
+          "shortLabel": "Side Panel",
+          "isPair": true,
+          "pairNote": "Wajib sepasang Kiri & Kanan (1 SKU = 1 Set)",
+          "cameraPreset": {
+            "position": [-1.45, 1.15, 1.85],
+            "target": [-0.32, 0.82, 0]
+          },
+          "options": [
+            {
+              "id": "crf_sp_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Cover aki & samping standar",
+              "isStock": true,
+              "glbFile": "crf150l_side_panel_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "crf_sp_v1",
+              "name": "Side Panel Pro Grip V1 (Set)",
+              "subtitle": "Sepasang Kiri & Kanan • Kontur ramping",
+              "glbFile": "crf150l_side_panel_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Mutiara",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "CRF-SIDE-WHT-SET",
+                  "defaultPrice": 210000
+                },
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1E2227",
+                  "finish": "matte",
+                  "sku": "CRF-SIDE-BLK-SET",
+                  "defaultPrice": 215000
+                },
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Racing",
+                  "hex": "#C81E1E",
+                  "finish": "glossy",
+                  "sku": "CRF-SIDE-RED-SET",
+                  "defaultPrice": 210000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tail_fender",
+          "label": "Tail / Spakbor Belakang",
+          "shortLabel": "Tail",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [-2.05, 1.28, 1.35],
+            "target": [-0.72, 0.9, 0]
+          },
+          "options": [
+            {
+              "id": "crf_tf_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Spakbor belakang standar pabrikan",
+              "isStock": true,
+              "glbFile": "crf150l_tail_fender_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "crf_tf_v1",
+              "name": "Tail Tidy MX V1",
+              "subtitle": "Ekor tipis + dudukan stop lamp LED",
+              "glbFile": "crf150l_tail_fender_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Racing",
+                  "hex": "#C81E1E",
+                  "finish": "glossy",
+                  "sku": "CRF-TAIL-RED",
+                  "defaultPrice": 145000
+                },
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1E2227",
+                  "finish": "matte",
+                  "sku": "CRF-TAIL-BLK",
+                  "defaultPrice": 150000
+                },
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Glossy",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "CRF-TAIL-WHT",
+                  "defaultPrice": 145000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "klx150",
+      "name": "Kawasaki KLX 150",
+      "brand": "Kawasaki",
+      "category": "trail",
+      "categoryLabel": "Trail",
+      "yearTag": "BF / S / SE",
+      "baseGlbFile": "klx150_base.glb",
+      "defaultCamera": {
+        "position": [3.25, 1.48, 2.9],
+        "target": [0, 0.64, 0]
+      },
+      "slots": [
+        {
+          "id": "front_fender",
+          "label": "Spakbor Depan",
+          "shortLabel": "Spakbor",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [2.25, 1.32, 1.85],
+            "target": [0.55, 0.78, 0]
+          },
+          "options": [
+            {
+              "id": "klx_ff_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Part standar pabrikan",
+              "isStock": true,
+              "glbFile": "klx150_front_fender_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "klx_ff_v1",
+              "name": "Spakbor KX Racing V1",
+              "subtitle": "Profil ramping bergaya KX250",
+              "glbFile": "klx150_front_fender_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "green_lime",
+                  "name": "Hijau Lime",
+                  "hex": "#4D9E24",
+                  "finish": "glossy",
+                  "sku": "KLX-FEND-GRN",
+                  "defaultPrice": 115000
+                },
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1F2328",
+                  "finish": "matte",
+                  "sku": "KLX-FEND-BLK",
+                  "defaultPrice": 120000
+                },
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Glossy",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "KLX-FEND-WHT",
+                  "defaultPrice": 115000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "headlamp",
+          "label": "Headlamp / Batok Depan",
+          "shortLabel": "Headlamp",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [1.7, 1.38, 1.15],
+            "target": [0.56, 1.04, 0]
+          },
+          "options": [
+            {
+              "id": "klx_hl_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Batok standar KLX 150",
+              "isStock": true,
+              "glbFile": "klx150_headlamp_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "klx_hl_v1",
+              "name": "Batok Gordon Style V1",
+              "subtitle": "Tajam dengan dual LED strip",
+              "glbFile": "klx150_headlamp_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "green_lime",
+                  "name": "Hijau Lime",
+                  "hex": "#4D9E24",
+                  "finish": "glossy",
+                  "sku": "KLX-HEAD-GRN",
+                  "defaultPrice": 175000
+                },
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1F2328",
+                  "finish": "matte",
+                  "sku": "KLX-HEAD-BLK",
+                  "defaultPrice": 180000
+                },
+                {
+                  "id": "orange_ktm",
+                  "name": "Oranye Enduro",
+                  "hex": "#EA580C",
+                  "finish": "glossy",
+                  "sku": "KLX-HEAD-ORG",
+                  "defaultPrice": 185000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shroud",
+          "label": "Shroud",
+          "shortLabel": "Shroud",
+          "isPair": true,
+          "pairNote": "Wajib sepasang Kiri & Kanan (1 SKU = 1 Set)",
+          "cameraPreset": {
+            "position": [2.1, 1.28, 2.2],
+            "target": [0.12, 0.76, 0]
+          },
+          "options": [
+            {
+              "id": "klx_sh_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Shroud bawaan KLX",
+              "isStock": true,
+              "glbFile": "klx150_shroud_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "klx_sh_v1",
+              "name": "Shroud KX Sharp V1 (Set)",
+              "subtitle": "Sepasang Kiri & Kanan • Plastik PP lentur",
+              "glbFile": "klx150_shroud_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "green_lime",
+                  "name": "Hijau Lime",
+                  "hex": "#4D9E24",
+                  "finish": "glossy",
+                  "sku": "KLX-SHRD-GRN-SET",
+                  "defaultPrice": 240000
+                },
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1F2328",
+                  "finish": "matte",
+                  "sku": "KLX-SHRD-BLK-SET",
+                  "defaultPrice": 245000
+                },
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Glossy",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "KLX-SHRD-WHT-SET",
+                  "defaultPrice": 240000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "side_panel",
+          "label": "Side Panel",
+          "shortLabel": "Side Panel",
+          "isPair": true,
+          "pairNote": "Wajib sepasang Kiri & Kanan (1 SKU = 1 Set)",
+          "cameraPreset": {
+            "position": [-1.45, 1.15, 1.85],
+            "target": [-0.32, 0.82, 0]
+          },
+          "options": [
+            {
+              "id": "klx_sp_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Side panel standar",
+              "isStock": true,
+              "glbFile": "klx150_side_panel_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "klx_sp_v1",
+              "name": "Side Panel Enduro V1 (Set)",
+              "subtitle": "Sepasang Kiri & Kanan",
+              "glbFile": "klx150_side_panel_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1F2328",
+                  "finish": "matte",
+                  "sku": "KLX-SIDE-BLK-SET",
+                  "defaultPrice": 205000
+                },
+                {
+                  "id": "green_lime",
+                  "name": "Hijau Lime",
+                  "hex": "#4D9E24",
+                  "finish": "glossy",
+                  "sku": "KLX-SIDE-GRN-SET",
+                  "defaultPrice": 200000
+                },
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Glossy",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "KLX-SIDE-WHT-SET",
+                  "defaultPrice": 200000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tail_fender",
+          "label": "Tail / Spakbor Belakang",
+          "shortLabel": "Tail",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [-2.05, 1.28, 1.35],
+            "target": [-0.72, 0.9, 0]
+          },
+          "options": [
+            {
+              "id": "klx_tf_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Spakbor belakang standar",
+              "isStock": true,
+              "glbFile": "klx150_tail_fender_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "klx_tf_v1",
+              "name": "Tail KX Racing V1",
+              "subtitle": "Ringan & tahan benturan",
+              "glbFile": "klx150_tail_fender_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "green_lime",
+                  "name": "Hijau Lime",
+                  "hex": "#4D9E24",
+                  "finish": "glossy",
+                  "sku": "KLX-TAIL-GRN",
+                  "defaultPrice": 140000
+                },
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1F2328",
+                  "finish": "matte",
+                  "sku": "KLX-TAIL-BLK",
+                  "defaultPrice": 145000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nmax",
+      "name": "Yamaha NMAX 155",
+      "brand": "Yamaha",
+      "category": "matic",
+      "categoryLabel": "Matic",
+      "yearTag": "All New / Turbo",
+      "baseGlbFile": "nmax_base.glb",
+      "defaultCamera": {
+        "position": [2.55, 1.25, 2.25],
+        "target": [0, 0.62, 0]
+      },
+      "slots": [
+        {
+          "id": "headlamp",
+          "label": "Batok Depan",
+          "shortLabel": "Batok",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [1.75, 1.25, 1.15],
+            "target": [0.55, 0.88, 0]
+          },
+          "options": [
+            {
+              "id": "nmax_hl_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Batok depan standar Yamaha",
+              "isStock": true,
+              "glbFile": "nmax_headlamp_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "nmax_hl_v1",
+              "name": "Batok Sport Visor V1",
+              "subtitle": "Garis tegas bergaya Maxi Sport",
+              "glbFile": "nmax_headlamp_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "matte_black",
+                  "name": "Hitam Doff",
+                  "hex": "#1C1F24",
+                  "finish": "matte",
+                  "sku": "NMAX-HEAD-BLK",
+                  "defaultPrice": 285000
+                },
+                {
+                  "id": "navy_matte",
+                  "name": "Biru Navy Doff",
+                  "hex": "#1E3A5F",
+                  "finish": "matte",
+                  "sku": "NMAX-HEAD-NVY",
+                  "defaultPrice": 295000
+                },
+                {
+                  "id": "silver_gloss",
+                  "name": "Silver Metalik",
+                  "hex": "#B8C0CC",
+                  "finish": "metallic",
+                  "sku": "NMAX-HEAD-SLV",
+                  "defaultPrice": 295000
+                },
+                {
+                  "id": "red_matte",
+                  "name": "Merah Doff",
+                  "hex": "#991B1B",
+                  "finish": "matte",
+                  "sku": "NMAX-HEAD-RED",
+                  "defaultPrice": 290000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front_fender",
+          "label": "Spakbor Depan",
+          "shortLabel": "Spakbor",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [1.85, 0.85, 1.35],
+            "target": [0.65, 0.45, 0]
+          },
+          "options": [
+            {
+              "id": "nmax_ff_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Spakbor depan standar",
+              "isStock": true,
+              "glbFile": "nmax_front_fender_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "nmax_ff_v1",
+              "name": "Spakbor Aero Winglet V1",
+              "subtitle": "Dengan sisi sayap sporty",
+              "glbFile": "nmax_front_fender_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "matte_black",
+                  "name": "Hitam Doff",
+                  "hex": "#1C1F24",
+                  "finish": "matte",
+                  "sku": "NMAX-FEND-BLK",
+                  "defaultPrice": 165000
+                },
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Glossy",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "NMAX-FEND-WHT",
+                  "defaultPrice": 165000
+                },
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Glossy",
+                  "hex": "#C81E1E",
+                  "finish": "glossy",
+                  "sku": "NMAX-FEND-RED",
+                  "defaultPrice": 170000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shockbreaker",
+          "label": "Shockbreaker",
+          "shortLabel": "Shock",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [-1.55, 0.78, 1.5],
+            "target": [-0.52, 0.48, 0]
+          },
+          "options": [
+            {
+              "id": "nmax_shk_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Shockbreaker standar pabrikan",
+              "isStock": true,
+              "glbFile": "nmax_shock_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "nmax_shk_v1",
+              "name": "Shock Tabung Pro Series (310mm)",
+              "subtitle": "Rebound adjustable • Set bawaan NMAX",
+              "glbFile": "nmax_shock_tabung_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "gold_black",
+                  "name": "Per Kuning • Tabung Emas",
+                  "hex": "#EAB308",
+                  "secondaryHex": "#D4AF37",
+                  "finish": "metallic",
+                  "sku": "NMAX-SHCK-GLD",
+                  "defaultPrice": 890000
+                },
+                {
+                  "id": "red_titanium",
+                  "name": "Per Merah • Tabung Titanium",
+                  "hex": "#DC2626",
+                  "secondaryHex": "#71717A",
+                  "finish": "metallic",
+                  "sku": "NMAX-SHCK-RED",
+                  "defaultPrice": 890000
+                },
+                {
+                  "id": "black_gold",
+                  "name": "Per Hitam • Tabung Emas",
+                  "hex": "#18181B",
+                  "secondaryHex": "#D4AF37",
+                  "finish": "metallic",
+                  "sku": "NMAX-SHCK-BLK",
+                  "defaultPrice": 920000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vario",
+      "name": "Honda Vario 160",
+      "brand": "Honda",
+      "category": "matic",
+      "categoryLabel": "Matic",
+      "yearTag": "125 / 150 / 160",
+      "baseGlbFile": "vario_base.glb",
+      "defaultCamera": {
+        "position": [2.5, 1.22, 2.2],
+        "target": [0, 0.62, 0]
+      },
+      "slots": [
+        {
+          "id": "headlamp",
+          "label": "Batok Depan",
+          "shortLabel": "Batok",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [1.7, 1.24, 1.1],
+            "target": [0.54, 0.88, 0]
+          },
+          "options": [
+            {
+              "id": "vario_hl_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Batok depan standar",
+              "isStock": true,
+              "glbFile": "vario_headlamp_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "vario_hl_v1",
+              "name": "Batok Sport Aero V1",
+              "subtitle": "Lekukan tajam & presisi OEM",
+              "glbFile": "vario_headlamp_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "matte_black",
+                  "name": "Hitam Doff",
+                  "hex": "#1C1F24",
+                  "finish": "matte",
+                  "sku": "VAR-HEAD-BLK",
+                  "defaultPrice": 215000
+                },
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Mutiara",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "VAR-HEAD-WHT",
+                  "defaultPrice": 215000
+                },
+                {
+                  "id": "red_matte",
+                  "name": "Merah Doff",
+                  "hex": "#991B1B",
+                  "finish": "matte",
+                  "sku": "VAR-HEAD-RED",
+                  "defaultPrice": 220000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front_fender",
+          "label": "Spakbor Depan",
+          "shortLabel": "Spakbor",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [1.8, 0.82, 1.3],
+            "target": [0.64, 0.44, 0]
+          },
+          "options": [
+            {
+              "id": "vario_ff_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Spakbor depan standar",
+              "isStock": true,
+              "glbFile": "vario_front_fender_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "vario_ff_v1",
+              "name": "Spakbor Racing Air Duct V1",
+              "subtitle": "Dilengkapi kisi udara samping",
+              "glbFile": "vario_front_fender_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "matte_black",
+                  "name": "Hitam Doff",
+                  "hex": "#1C1F24",
+                  "finish": "matte",
+                  "sku": "VAR-FEND-BLK",
+                  "defaultPrice": 145000
+                },
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Racing",
+                  "hex": "#C81E1E",
+                  "finish": "glossy",
+                  "sku": "VAR-FEND-RED",
+                  "defaultPrice": 145000
+                },
+                {
+                  "id": "blue_matte",
+                  "name": "Biru Doff",
+                  "hex": "#1E40AF",
+                  "finish": "matte",
+                  "sku": "VAR-FEND-BLU",
+                  "defaultPrice": 150000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shockbreaker",
+          "label": "Shockbreaker",
+          "shortLabel": "Shock",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [-1.5, 0.78, 1.45],
+            "target": [-0.5, 0.48, 0]
+          },
+          "options": [
+            {
+              "id": "vario_shk_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Mono shock standar",
+              "isStock": true,
+              "glbFile": "vario_shock_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "vario_shk_v1",
+              "name": "Shock Tabung Atas 330mm",
+              "subtitle": "Single shock • Preload & klik rebound",
+              "glbFile": "vario_shock_tabung_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "red_gold",
+                  "name": "Per Merah • Tabung Emas",
+                  "hex": "#DC2626",
+                  "secondaryHex": "#D4AF37",
+                  "finish": "metallic",
+                  "sku": "VAR-SHCK-RED",
+                  "defaultPrice": 560000
+                },
+                {
+                  "id": "yellow_silver",
+                  "name": "Per Kuning • Tabung Silver",
+                  "hex": "#EAB308",
+                  "secondaryHex": "#CBD5E1",
+                  "finish": "metallic",
+                  "sku": "VAR-SHCK-YLW",
+                  "defaultPrice": 560000
+                },
+                {
+                  "id": "black_titanium",
+                  "name": "Per Hitam • Tabung Titanium",
+                  "hex": "#18181B",
+                  "secondaryHex": "#71717A",
+                  "finish": "metallic",
+                  "sku": "VAR-SHCK-BLK",
+                  "defaultPrice": 585000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "beat",
+      "name": "Honda BeAT",
+      "brand": "Honda",
+      "category": "matic",
+      "categoryLabel": "Matic",
+      "yearTag": "Deluxe / Street",
+      "baseGlbFile": "beat_base.glb",
+      "defaultCamera": {
+        "position": [2.4, 1.18, 2.1],
+        "target": [0, 0.58, 0]
+      },
+      "slots": [
+        {
+          "id": "headlamp",
+          "label": "Batok Depan",
+          "shortLabel": "Batok",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [1.65, 1.2, 1.05],
+            "target": [0.5, 0.84, 0]
+          },
+          "options": [
+            {
+              "id": "beat_hl_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Batok depan standar",
+              "isStock": true,
+              "glbFile": "beat_headlamp_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "beat_hl_v1",
+              "name": "Batok Urban Sport V1",
+              "subtitle": "Ringan & presisi plug-and-play",
+              "glbFile": "beat_headlamp_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1C1F24",
+                  "finish": "matte",
+                  "sku": "BEAT-HEAD-BLK",
+                  "defaultPrice": 165000
+                },
+                {
+                  "id": "green_sage",
+                  "name": "Hijau Matte Deluxe",
+                  "hex": "#3F6251",
+                  "finish": "matte",
+                  "sku": "BEAT-HEAD-GRN",
+                  "defaultPrice": 170000
+                },
+                {
+                  "id": "blue_gloss",
+                  "name": "Biru Glossy",
+                  "hex": "#2563EB",
+                  "finish": "glossy",
+                  "sku": "BEAT-HEAD-BLU",
+                  "defaultPrice": 165000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front_fender",
+          "label": "Spakbor Depan",
+          "shortLabel": "Spakbor",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [1.75, 0.8, 1.25],
+            "target": [0.6, 0.42, 0]
+          },
+          "options": [
+            {
+              "id": "beat_ff_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Spakbor depan standar",
+              "isStock": true,
+              "glbFile": "beat_front_fender_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "beat_ff_v1",
+              "name": "Spakbor Slim Street V1",
+              "subtitle": "Profil ramping harian",
+              "glbFile": "beat_front_fender_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "black_matte",
+                  "name": "Hitam Doff",
+                  "hex": "#1C1F24",
+                  "finish": "matte",
+                  "sku": "BEAT-FEND-BLK",
+                  "defaultPrice": 115000
+                },
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Glossy",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "BEAT-FEND-WHT",
+                  "defaultPrice": 115000
+                },
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Racing",
+                  "hex": "#DC2626",
+                  "finish": "glossy",
+                  "sku": "BEAT-FEND-RED",
+                  "defaultPrice": 120000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shockbreaker",
+          "label": "Shockbreaker",
+          "shortLabel": "Shock",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [-1.45, 0.76, 1.4],
+            "target": [-0.48, 0.45, 0]
+          },
+          "options": [
+            {
+              "id": "beat_shk_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Shockbreaker standar",
+              "isStock": true,
+              "glbFile": "beat_shock_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "beat_shk_v1",
+              "name": "Shock Tabung Compact 310mm",
+              "subtitle": "Empuk untuk jalan perkotaan",
+              "glbFile": "beat_shock_tabung_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "yellow_gold",
+                  "name": "Per Kuning • Tabung Emas",
+                  "hex": "#EAB308",
+                  "secondaryHex": "#D4AF37",
+                  "finish": "metallic",
+                  "sku": "BEAT-SHCK-YLW",
+                  "defaultPrice": 485000
+                },
+                {
+                  "id": "red_black",
+                  "name": "Per Merah • Tabung Hitam",
+                  "hex": "#DC2626",
+                  "secondaryHex": "#18181B",
+                  "finish": "metallic",
+                  "sku": "BEAT-SHCK-RED",
+                  "defaultPrice": 485000
+                },
+                {
+                  "id": "chrome_black",
+                  "name": "Per Hitam • Tabung Silver",
+                  "hex": "#18181B",
+                  "secondaryHex": "#D4D4D8",
+                  "finish": "metallic",
+                  "sku": "BEAT-SHCK-BLK",
+                  "defaultPrice": 495000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bebek_supra",
+      "name": "Honda Supra X 125",
+      "brand": "Honda",
+      "category": "bebek",
+      "categoryLabel": "Bebek",
+      "yearTag": "Underbone Series",
+      "baseGlbFile": "bebek_base.glb",
+      "defaultCamera": {
+        "position": [2.5, 1.22, 2.2],
+        "target": [0, 0.62, 0]
+      },
+      "slots": [
+        {
+          "id": "headlamp",
+          "label": "Batok Depan",
+          "shortLabel": "Batok",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [1.7, 1.25, 1.1],
+            "target": [0.52, 0.9, 0]
+          },
+          "options": [
+            {
+              "id": "bbk_hl_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Batok lampu standar",
+              "isStock": true,
+              "glbFile": "bebek_headlamp_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "bbk_hl_v1",
+              "name": "Batok Road Race V1",
+              "subtitle": "Desain ramping underbone",
+              "glbFile": "bebek_headlamp_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "black_gloss",
+                  "name": "Hitam Glossy",
+                  "hex": "#17191C",
+                  "finish": "glossy",
+                  "sku": "BBK-HEAD-BLK",
+                  "defaultPrice": 155000
+                },
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Racing",
+                  "hex": "#C81E1E",
+                  "finish": "glossy",
+                  "sku": "BBK-HEAD-RED",
+                  "defaultPrice": 155000
+                },
+                {
+                  "id": "blue_gloss",
+                  "name": "Biru Metallic",
+                  "hex": "#1D4ED8",
+                  "finish": "metallic",
+                  "sku": "BBK-HEAD-BLU",
+                  "defaultPrice": 160000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "front_fender",
+          "label": "Spakbor Depan",
+          "shortLabel": "Spakbor",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [1.8, 0.85, 1.3],
+            "target": [0.64, 0.46, 0]
+          },
+          "options": [
+            {
+              "id": "bbk_ff_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Spakbor depan standar",
+              "isStock": true,
+              "glbFile": "bebek_front_fender_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "bbk_ff_v1",
+              "name": "Spakbor Underbone Aero V1",
+              "subtitle": "Presisi dudukan baut standar",
+              "glbFile": "bebek_front_fender_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "black_gloss",
+                  "name": "Hitam Glossy",
+                  "hex": "#17191C",
+                  "finish": "glossy",
+                  "sku": "BBK-FEND-BLK",
+                  "defaultPrice": 110000
+                },
+                {
+                  "id": "red_gloss",
+                  "name": "Merah Racing",
+                  "hex": "#C81E1E",
+                  "finish": "glossy",
+                  "sku": "BBK-FEND-RED",
+                  "defaultPrice": 110000
+                },
+                {
+                  "id": "white_gloss",
+                  "name": "Putih Glossy",
+                  "hex": "#F1F3F5",
+                  "finish": "glossy",
+                  "sku": "BBK-FEND-WHT",
+                  "defaultPrice": 115000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "shockbreaker",
+          "label": "Shockbreaker",
+          "shortLabel": "Shock",
+          "isPair": false,
+          "cameraPreset": {
+            "position": [-1.5, 0.82, 1.45],
+            "target": [-0.5, 0.5, 0]
+          },
+          "options": [
+            {
+              "id": "bbk_shk_stock",
+              "name": "Bawaan / Standar",
+              "subtitle": "Dual shock standar",
+              "isStock": true,
+              "glbFile": "bebek_shock_stock.glb",
+              "placeholderStyle": "stock",
+              "colors": []
+            },
+            {
+              "id": "bbk_shk_v1",
+              "name": "Shock Tabung Dual 340mm",
+              "subtitle": "Set dual shock • Tahan beban harian",
+              "glbFile": "bebek_shock_tabung_v1.glb",
+              "placeholderStyle": "v1",
+              "colors": [
+                {
+                  "id": "red_gold",
+                  "name": "Per Merah • Tabung Emas",
+                  "hex": "#DC2626",
+                  "secondaryHex": "#D4AF37",
+                  "finish": "metallic",
+                  "sku": "BBK-SHCK-RED",
+                  "defaultPrice": 620000
+                },
+                {
+                  "id": "black_gold",
+                  "name": "Per Hitam • Tabung Emas",
+                  "hex": "#18181B",
+                  "secondaryHex": "#D4AF37",
+                  "finish": "metallic",
+                  "sku": "BBK-SHCK-BLK",
+                  "defaultPrice": 640000
+                },
+                {
+                  "id": "yellow_silver",
+                  "name": "Per Kuning • Tabung Silver",
+                  "hex": "#EAB308",
+                  "secondaryHex": "#CBD5E1",
+                  "finish": "metallic",
+                  "sku": "BBK-SHCK-YLW",
+                  "defaultPrice": 620000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
